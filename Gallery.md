@@ -16,5 +16,11 @@ When your monster begins its rampage...
 Once your monster has destroyed the town
 ![Epilogue](http://dl.dropbox.com/u/8028792/Projects/Images/win3.png)
 
-Or the Ending screen, in case you were defeated by villagers
+Alternatively you might get attacked by villagers
+![Villager Attack](http://dl.dropbox.com/u/8028792/Projects/Images/Villagers.png)
+
+Leading to the losing ending
 ![Loss Screen](http://dl.dropbox.com/u/8028792/Projects/Images/loss%20screen.png)
+
+Here is the debug screen, which gives a bit of insight into how the game tracks monsters and tasks
+![Debug Screen](http://dl.dropbox.com/u/8028792/Projects/Images/debug%20screen.png)
